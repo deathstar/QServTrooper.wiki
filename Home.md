@@ -21,3 +21,14 @@ ensure that the qserv folder is named "qserv"
 make sure you've configured the server in server-init.cfg
 
 `./qserv` to start the server
+
+**Common problems**
+'./qserv: No such file or directory' - you forgot to use 'make'
+
+'make: command not found' - you don't have make install [[xCode|http://developer.apple.com/technologies/tools/xcode.html]]
+
+'master server registration failed: failed pinging server' - you haven't forwarded your ports correctly, refer to [[this|http://quadropolis.us/node/2525]]
+
+
+
+
