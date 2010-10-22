@@ -14,10 +14,10 @@ open terminal
 
 ensure that the qserv folder is named "qserv"
 
-*cd qserv* to change directories to qserv
+`cd qserv` to change directories to qserv
 
-*make* to compile the code
+`make` to compile the code
 
 make sure you've configured the server in server-init.cfg
 
-*./qserv* to start the server
+`./qserv` to start the server
