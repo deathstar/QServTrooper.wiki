@@ -12,7 +12,7 @@ to get started, you'll need 'make' which comes standard with xCode on mac, and o
 
 open terminal
 
-download qserv by typing `git://github.com/deathstar/QServ.git`
+download qserv by typing `git clone git://github.com/deathstar/QServ.git`
 
 ensure that the qserv folder is named "qserv"
 
