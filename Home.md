@@ -1,16 +1,18 @@
 Thanks for visiting the QServ Wiki! 
 
-## Description
+**Description**
 
 This mod is about simplicity, elegance and convince.
 
-## Requirements
+**Requirements**
 
 to get started, you'll need 'make' which comes standard with xCode on mac, and on linux. Make sure you have all the rest of the [[components|http://cube.wikispaces.com/Building+and+Compiling]] as well.
 
-## Install
+**Install**
 
 open terminal
+
+download qserv by typing `git://github.com/deathstar/QServ.git`
 
 ensure that the qserv folder is named "qserv"
 
@@ -22,7 +24,7 @@ make sure you've configured the server in server-init.cfg
 
 `./qserv` to start the server
 
-## Common problems
+**Common problems**
 
 `./qserv: No such file or directory` - you forgot to use 'make'
 
