@@ -1,7 +1,5 @@
 Thanks for visiting the QServ Wiki! 
 
-**Description**
-
 This mod is about simplicity, elegance and convince.
 
 **Requirements**
