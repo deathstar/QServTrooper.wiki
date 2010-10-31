@@ -10,6 +10,8 @@ to get started, you'll need 'make' which comes standard with xCode on mac, and o
 
 **Install**
 
+Mac users, watch the [[video tutorial|http://www.youtube.com/watch?v=YxtrIr1RVAc]]
+
 open terminal
 
 download qserv by typing `git clone git://github.com/deathstar/QServ.git`
