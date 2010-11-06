@@ -4,9 +4,11 @@ This mod is about simplicity, elegance and convince.
 
 **Requirements**
 
-to get started, you'll need 'make' which comes standard with xCode on mac, and on linux. Make sure you have all the rest of the [[components|http://cube.wikispaces.com/Building+and+Compiling]] as well.
+to get started, you'll need 'make' which comes standard with xCode on mac, and on linux. Make sure you have all the rest of the [[components|http://cube.wikispaces.com/Building+and+Compiling]] as well. If you are using windows, you can download a precompiled binary.
 
 **Install**
+
+Windows users, download a precompiled version by clicking on the big "Download" button at the top right of this page. Configure your server in server-init.cfg and run server.bat to start your server.
 
 Mac users, watch the [[video tutorial|http://www.youtube.com/watch?v=YxtrIr1RVAc]]
 
