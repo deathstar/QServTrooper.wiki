@@ -8,9 +8,11 @@ to get started, you'll need 'make' which comes standard with xCode on mac, and o
 
 **Install**
 
-Windows users, download a precompiled version by clicking on the big "Download" button at the top right of this page. Configure your server in server-init.cfg and run server.bat to start your server.
+Windows users, download a precompiled version by clicking on the big "Download" button at the top right of the Source page. Configure your server in server-init.cfg and run server.bat to start QServ.
 
 Mac users, watch the [[video tutorial|http://www.youtube.com/watch?v=YxtrIr1RVAc]]
+
+or do it manually
 
 open terminal
 
