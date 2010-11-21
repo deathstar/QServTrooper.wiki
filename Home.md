@@ -11,9 +11,13 @@ Make sure you also have [[git|http://git-scm.com/download]], and [[cmake|http://
 
 make sure you have cmake, git and the rest of the stuff you need
 open a command line, "terminal" on mac and linux.
+
 `cd QServ`
+
 `cmake .`
+
 `make`
+
 `./qserv` to start your server, or `nohup ./qserv &' to run your server in the background, use `killall qserv` to stop the server.
 
 **Common problems**
