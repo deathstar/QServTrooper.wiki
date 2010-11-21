@@ -18,7 +18,7 @@ open a command line, "terminal" on mac and linux.
 
 `make`
 
-`./qserv` to start your server, or `nohup ./qserv &' to run your server in the background, use `killall qserv` to stop the server.
+`./qserv` to start your server, or `nohup ./qserv &` to run your server in the background, use `killall qserv` to stop the server.
 
 **Common problems**
 
