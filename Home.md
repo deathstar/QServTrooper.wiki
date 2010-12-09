@@ -1,3 +1,4 @@
+[[Home|https://github.com/deathstar/QServ/wiki/Home/]] [[Configuration|https://github.com/deathstar/QServ/wiki/Home/]]
 Thanks for visiting the QServ Wiki! 
 
 The latest available version of QServ is **3.0**. Installing, compiling and starting can all be done in bash. if your computer meets the below requirements, please continue to Install. 
