@@ -1,6 +1,6 @@
 [[Home|https://github.com/deathstar/QServ/wiki/Home/]] | [[Configuration|https://github.com/deathstar/QServ/wiki/Configuration/]]
 
-## server-init.cfg
+**server-init.cfg configuration**
 minimal Configuring of QServ can be done in the included server-init.cfg file. Below is a definition of the commands 
 
 `serverdesc "QServ Unnamed"` - the description of the server for the server list
