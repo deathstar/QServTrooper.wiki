@@ -1,0 +1,30 @@
+Configuring QServ can be done in the included server-init.cfg file. Below is a definition of the commands 
+
+//Server
+serverdesc "QServ Unnamed" - the description of the server for the server list
+adminpass "qserv" - the admin password used with #invadmin (adminpass) and /setmaster (adminpass)
+serverport 10000 - the server port 
+maxclients 16 - the maximum amount of clients allowed to connect
+serverbotlimit 20 - the max bot limit (veto'd for admins)
+
+//Banner
+addbanner "Problems? Visit us on IRC: ^f4#c2 ^f7@ ^f3irc.gamesurge.net"
+addbanner "Type ^f1#help ^f7for a list of commands"
+bannermillis 100000 - intervol between banners
+
+//IRC
+ircignore 0 - if set to one, will not connect to IRC
+irchost irc.gamesurge.net - the IRC server
+ircchan #Shockzone - the IRC channel
+ircbotname QBot - the botname for IRC
+irc_operators "DeathStar and Jonlimle" - the operators called on IRC when #callops command is issued, set to (none) to disable
+
+//Anonymous 
+qserv_info "Server is running ^f4QServ 2.5 ^f7- ^f1www.bit.ly/qserv" - info for #info command
+msg_to_console 1 - echo what people type on the server to console
+shotguninsta 0 - substitute shotguns for rifles in instagib
+botname "Bot" - a different botname
+
+
+
+
