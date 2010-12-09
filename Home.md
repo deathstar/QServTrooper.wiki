@@ -1,4 +1,4 @@
-[[Home|https://github.com/deathstar/QServ/wiki/Home/]] | [[Configuration|https://github.com/deathstar/QServ/wiki/Home/]]
+[[Home|https://github.com/deathstar/QServ/wiki/Home/]] | [[Configuration|https://github.com/deathstar/QServ/wiki/Configuration/]]
 
 Thanks for visiting the QServ Wiki! 
 
