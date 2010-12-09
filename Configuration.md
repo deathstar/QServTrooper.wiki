@@ -1,3 +1,5 @@
+[[Home|https://github.com/deathstar/QServ/wiki/Home/]] | [[Configuration|https://github.com/deathstar/QServ/wiki/Configuration/]]
+
 Configuring QServ can be done in the included server-init.cfg file. Below is a definition of the commands 
 
 //Server
