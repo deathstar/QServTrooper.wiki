@@ -20,6 +20,8 @@ open a command line, "terminal" on mac and linux.
 
 `./qserv` to start your server, or `nohup ./qserv &` to run your server in the background, use `killall qserv` to stop the server.
 
+once your done, refer to the [[Configuration page|https://github.com/deathstar/QServ/wiki/Configuration]].
+
 **Common problems**
 
 `segmentation fault` - this is a common problem, and we are working on it. Continually try restarting the server, eventually the IRC Bot will send an on-time ping to the server and it will launch correctly.
