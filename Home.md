@@ -2,12 +2,12 @@
 
 Thanks for visiting the QServ Wiki! 
 
-The latest available version of QServ is **3.0**. Installing, compiling and starting can all be done in bash. if your computer meets the below requirements, please continue to Install. 
+The latest available version of QServ is **4.0**: Cheetah. Installing, compiling and starting can all be done in Terminal. if your computer meets the below requirements, please continue to Install. 
 
 **Requirements**
 
 to get started, you'll need 'make' which comes standard with xCode on mac, and on linux. Make sure you have all the rest of the [[components|http://cube.wikispaces.com/Building+and+Compiling]] as well. If you are using windows, you can download a precompiled binary.
-Make sure you also have [[git|http://git-scm.com/download]], and [[cmake|http://www.cmake.org/]].
+Make sure you also have [[git|http://git-scm.com/download]], [[cmake|http://www.cmake.org/]] and [[GeoIP|http://geolite.maxmind.com/download/geoip/api/c/]]
 
 **Install**
 
@@ -26,7 +26,7 @@ once your done, refer to the [[Configuration page|https://github.com/deathstar/Q
 
 **Common problems**
 
-`segmentation fault` - this is a common problem, and we are working on it. Continually try restarting the server, eventually the IRC Bot will send an on-time ping to the server and it will launch correctly.
+`GeoIP errors` - you do not have the GeoIP library installed
 
 `./qserv: No such file or directory` - you forgot to use 'make'
 
