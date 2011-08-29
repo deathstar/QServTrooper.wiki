@@ -30,7 +30,9 @@ minimal Configuring of QServ can be done in the included server-init.cfg file. B
 
 `irc_operators "DeathStar and Jonlimle"` - the operators called on IRC when #callops command is issued, set to (none) to disable
 
-`qserv_info "Server is running ^f4QServ 2.5 ^f7- ^f1www.bit.ly/qserv"` - info for #info command
+`qserv_info "Server is running ^f4QServ ^f34.0 ^f7- ^f1www.bit.ly/qserv"` - echo message for #info command
+
+`teamkill_penalty 1` - suicide clients for fragging teammates (0 to disable)
 
 `msg_to_console 1` - echo what people type on the server to console
 
