@@ -1,6 +1,6 @@
 [[Home|https://github.com/deathstar/QServ/wiki/Home/]] | [[Configuration|https://github.com/deathstar/QServ/wiki/Configuration/]] | [[Commands|https://github.com/deathstar/QServ/wiki/Commands/]] 
 
-##QServ Commands
+###Server commands
 
 me
 say
