@@ -20,7 +20,7 @@ minimal Configuring of QServ can be done in the included server-init.cfg file. B
 
 `bannermillis 100000` - intervol between banners
 
-`ircignore 0` - if set to one, will not connect to IRC
+`enableirc 0` - change to 1 to enable IRC (disabled by default)
 
 `irchost irc.gamesurge.net` - the IRC server
 
