@@ -6,6 +6,8 @@ me
 
 say
 
+getversion
+
 pm
 
 help
