@@ -2,7 +2,7 @@
 
 Thanks for visiting the QServ Wiki! 
 
-The latest available version of QServ is **4.0**: Cheetah. Installing, compiling and starting can all be done in Terminal. if your computer meets the below requirements, please continue to Install. 
+The latest available version of QServ is **5.0**: Cheetah. Installing, compiling and starting can all be done in Terminal. if your computer meets the below requirements, please continue to Install. 
 
 **Requirements**
 
