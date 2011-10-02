@@ -4,6 +4,8 @@
 
 me
 
+stats
+
 say
 
 getversion
