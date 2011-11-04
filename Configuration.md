@@ -40,7 +40,11 @@ minimal Configuring of QServ can be done in the included server-init.cfg file. B
 
 `botname "Bot"` - a different botname
 
-`swarewordface ":[]"` - face when someone swears 
+`swaretext ":[]"` - text when someone swares
+
+`enablegeoip` - set to 1 to GeoIP which gets the country of clients on connect
+
+`enablestopservercmd` - allows #stopserver command for admins if enabled
 
 **advanced configuration**
 
