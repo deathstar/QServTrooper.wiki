@@ -46,6 +46,8 @@ minimal Configuring of QServ can be done in the included server-init.cfg file. B
 
 `enablestopservercmd` - allows #stopserver command for admins if enabled
 
+`qservversion "Running QServ"` - the text echoed for the "#getversion" command
+
 **advanced configuration**
 
 Since QServ is written partially in C++ and Lua, it is easily moddable. Lua is a fairly simple language and changing things should be pretty easy to do. Most lua scripts for QServ are in the qserv/scripts directory, open the file with a text editor and change what you want.  
