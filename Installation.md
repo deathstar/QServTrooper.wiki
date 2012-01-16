@@ -28,7 +28,16 @@ once your done, refer to the [[Configuration page|https://github.com/deathstar/Q
 
 **Common problems**
 
-`GeoIP errors` - you do not have the GeoIP library installed
+`/Users/x90265/Desktop/QServ/fpsgame/server.cpp:2:19: error: GeoIP.h: No such file or directory
+/Users/x90265/Desktop/QServ/fpsgame/server.cpp: In function ‘void server::parsepacket(int, int, packetbuf&)’:
+/Users/x90265/Desktop/QServ/fpsgame/server.cpp:2283: error: ‘GeoIP’ was not declared in this scope
+/Users/x90265/Desktop/QServ/fpsgame/server.cpp:2283: error: ‘gi’ was not declared in this scope
+/Users/x90265/Desktop/QServ/fpsgame/server.cpp:2284: error: ‘GEOIP_STANDARD’ was not declared in this scope
+/Users/x90265/Desktop/QServ/fpsgame/server.cpp:2284: error: ‘GeoIP_open’ was not declared in this scope
+/Users/x90265/Desktop/QServ/fpsgame/server.cpp:2285: error: ‘GeoIP_country_name_by_name’ was not declared in this scope
+make[2]: *** [CMakeFiles/qserv.dir/fpsgame/server.cpp.o] Error 1
+make[1]: *** [CMakeFiles/qserv.dir/all] Error 2
+make: *** [all] Error 2` - you do not have the GeoIP library installed
 
 `./qserv: No such file or directory` - you forgot to use 'make'
 
