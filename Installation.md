@@ -7,7 +7,9 @@ The latest available version of QServ is **8.0**: PROServer. Installing, compili
 **Requirements**
 
 to get started, you'll need 'make' which comes standard with xCode on mac, and on linux. Make sure you have all the rest of the [[components|http://cube.wikispaces.com/Building+and+Compiling]] as well. If you are using windows, you can download a precompiled binary.
-Make sure you also have [[git|http://git-scm.com/download]], [[cmake|http://www.cmake.org/]] and [[GeoIP|http://geolite.maxmind.com/download/geoip/api/c/]]
+Make sure you also have [[git|http://git-scm.com/download]], [[cmake|http://www.cmake.org/]] and [[GeoIP|http://geolite.maxmind.com/download/geoip/api/c/]].
+
+For help with installing GeoIP (player country identification) check out this [[guide|http://geolite.maxmind.com/download/geoip/api/ruby/INSTALL]] or if you would like to install QServ without GeoIP, [[click here|https://github.com/deathstar/QServ/downloads]].
 
 **Install**
 
