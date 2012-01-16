@@ -28,22 +28,14 @@ once your done, refer to the [[Configuration page|https://github.com/deathstar/Q
 
 **Common problems**
 
-`/Users/x90265/Desktop/QServ/fpsgame/server.cpp:2:19: error: GeoIP.h: No such file or directory
-/Users/x90265/Desktop/QServ/fpsgame/server.cpp: In function ‘void server::parsepacket(int, int, packetbuf&)’:
-/Users/x90265/Desktop/QServ/fpsgame/server.cpp:2283: error: ‘GeoIP’ was not declared in this scope
-/Users/x90265/Desktop/QServ/fpsgame/server.cpp:2283: error: ‘gi’ was not declared in this scope
-/Users/x90265/Desktop/QServ/fpsgame/server.cpp:2284: error: ‘GEOIP_STANDARD’ was not declared in this scope
-/Users/x90265/Desktop/QServ/fpsgame/server.cpp:2284: error: ‘GeoIP_open’ was not declared in this scope
-/Users/x90265/Desktop/QServ/fpsgame/server.cpp:2285: error: ‘GeoIP_country_name_by_name’ was not declared in this scope
-make[2]: *** [CMakeFiles/qserv.dir/fpsgame/server.cpp.o] Error 1
-make[1]: *** [CMakeFiles/qserv.dir/all] Error 2
-make: *** [all] Error 2` - you do not have the GeoIP library installed
+`Master server registration to sauerbraten.org failed (failed pinging server)` - you haven't forwarded your server ports correctly, refer to [[this|http://quadropolis.us/node/2525]]
+
+`/Users/x90265/Desktop/QServ/fpsgame/server.cpp:2:19: error: GeoIP.h: No such file or directory` - you do not have the GeoIP library installed
 
 `./qserv: No such file or directory` - you forgot to use 'make'
 
-`make: command not found` - you don't have make, mac users install [[xCode|http://developer.apple.com/technologies/tools/xcode.html]], linux users: [[click here|http://www.linuxforums.org/forum/mandriva-linux/87569-how-install-make.html]]
+`make: command not found` - you don't have make, mac users install [[xCode|http://developer.apple.com/technologies/tools/xcode.html]], linux users: [[click here|http://www.linuxforums.org/forum/mandriva-linux/87569-how-install-make.html]], windows users this problem is obsolete. 
 
-`Master server registration to sauerbraten.org failed (failed pinging server)` - you haven't forwarded your ports correctly, refer to [[this|http://quadropolis.us/node/2525]]
 
 
 
