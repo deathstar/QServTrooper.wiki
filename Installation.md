@@ -30,7 +30,7 @@ once your done, refer to the [[Configuration page|https://github.com/deathstar/Q
 
 `Master server registration to sauerbraten.org failed (failed pinging server)` - you haven't forwarded your server ports correctly, refer to [[this|http://quadropolis.us/node/2525]]
 
-`/Users/x90265/Desktop/QServ/fpsgame/server.cpp:2:19: error: GeoIP.h: No such file or directory` - you do not have the GeoIP library installed
+`/Users/username/QServ/fpsgame/server.cpp:2:19: error: GeoIP.h: No such file or directory` - you do not have the GeoIP library installed
 
 `./qserv: No such file or directory` - you forgot to use 'make'
 
