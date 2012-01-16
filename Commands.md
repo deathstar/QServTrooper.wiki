@@ -1,20 +1,22 @@
 [[Installation|https://github.com/deathstar/QServ/wiki/Home/]] | [[Configuration|https://github.com/deathstar/QServ/wiki/Configuration/]] | [[Commands|https://github.com/deathstar/QServ/wiki/Commands/]] 
 
-###Server commands
+###Server Commands
 
 me
 
 stats
 
-say
+echo
 
 getversion
 
 pm
 
-help
+cmds
 
 info
+
+enablestopservercmd
 
 uptime
 
@@ -26,7 +28,9 @@ callops
 
 forceintermission 
 
-allow/disallowmaster
+allowmaster
+
+disallowmaster
 
 ip 
 
