@@ -8,6 +8,8 @@ stats
 
 echo
 
+revokepriv
+
 getversion
 
 pm
