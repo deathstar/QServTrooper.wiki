@@ -2,7 +2,7 @@
 
 ###Server Commands
 
-me
+**me**
 
 stats
 
