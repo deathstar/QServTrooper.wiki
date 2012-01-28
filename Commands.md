@@ -2,7 +2,7 @@
 
 ###Server Commands
 
-**me**
+**me** echo your name and text to all 
 
 stats
 
