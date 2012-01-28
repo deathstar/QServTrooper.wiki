@@ -10,11 +10,17 @@ Echo your name and text to all
 
 Get the stats of yourself, or a client
 
-echo
+**echo**
 
-revokepriv
+Echo your text to all
 
-getversion
+**revokepriv**
+
+Revoke a clients privilege 
+
+**getversion**
+
+Get the current QServ version 
 
 pm
 
