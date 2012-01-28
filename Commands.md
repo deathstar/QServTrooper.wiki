@@ -4,7 +4,7 @@
 
 **me** 
 
-Echo your name and text to all 
+- Echo your name and text to all 
 
 **stats** 
 
