@@ -8,11 +8,19 @@ minimal Configuring of QServ can be done in the included server-init.cfg file. B
 
 `adminpass "qserv"` - the admin password used with #invadmin (adminpass) and /setmaster (adminpass)
 
+`operators "Admin"` - set the admin/operator(s) of the server
+
 `serverport 10000` - the server port 
+
+`tkmsg "You were killed for fragging your teammate"` - message when teamkill is committed 
+
+`pingwarnmsg "your ping is higher than this servers ping limit of 550; please lower your ping"` - message when clients ping is too high
 
 `maxclients 16` - the maximum amount of clients allowed to connect
 
 `serverbotlimit 20` - the max bot limit (veto'd for admins)
+
+`addspreemsg 20 "is" "AMAZING!"` - a kill-spree message at 20 kills that says (name) is amazing
 
 `addbanner "Problems? Visit us on IRC: ^f4#c2 ^f7@ ^f3irc.gamesurge.net"`
 
