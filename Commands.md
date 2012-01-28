@@ -2,9 +2,9 @@
 
 ###Server Commands
 
-**me** echo your name and text to all 
+**me** Echo your name and text to all 
 
-stats
+**stats** Get the stats of yourself, or a client
 
 echo
 
