@@ -2,7 +2,7 @@
 
 Thanks for visiting the QServ Wiki! 
 
-The latest available version of QServ is **8.0**: PROServer. Installing, compiling and starting can all be done in Terminal. if your computer meets the below requirements, please continue to Install. 
+The latest available version of QServ is the new, improved, super-fast **9.0**: PRO. Installing, compiling and starting can all be done in Terminal. if your computer meets the below requirements, please continue to Install. 
 
 **Requirements**
 
