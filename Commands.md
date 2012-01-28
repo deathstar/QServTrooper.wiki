@@ -8,52 +8,84 @@
 
 **stats** 
 
-Get the stats of yourself, or a client
+- Get the stats of yourself, or a client
 
 **echo**
 
-Echo your text to all
+- Echo your text to all
 
 **revokepriv**
 
-Revoke a clients privilege 
+- Revoke a clients privilege 
 
 **getversion**
 
-Get the current QServ version 
+- Get the current QServ version 
 
-pm
+**pm**
 
-cmds
+- Send a private message to someone
 
-info
+**cmds**
 
-enablestopservercmd
+- Get a list of commands
 
-uptime
+**info**
 
-frag
+- Get the server name, information, time and date
 
-killall 
+**enablestopservercmd**
 
-callops 
+- Enable the command to stop server as admin
 
-forceintermission 
+**uptime**
 
-allowmaster
+- Get the current uptime of the server
 
-disallowmaster
+**frag**
 
-ip 
+- Kill another client on the server
 
-invadmin
+**killall**
 
-kick 
+- Frag everyone  
 
-ban
+**callops **
 
-clearb
+- Call server owners/operators through Console and in IRC if enabled
 
-stopserver
+**forceintermission **
+
+- Force the next game intermission 
+
+**allowmaster**
+
+- Allow/Disallow the /setmaster 1 command
+
+**ip** 
+
+- Get the IP address of a client 
+
+**invadmin**
+
+- Claim admin invisibly 
+
+**kick**
+
+- Kick a client from the server temporarily 
+
+**ban**
+
+- Ban a client from the server
+
+**clearb**
+
+- Clear server bans
+
+**stopserver**
+
+- Stop the server if command is enabled
  
-pausegame
+**pausegame**
+
+- Pause the current game
