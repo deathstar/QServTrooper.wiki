@@ -1,6 +1,6 @@
 [[Installation|https://github.com/deathstar/QServ/wiki/Home/]] | [[Configuration|https://github.com/deathstar/QServ/wiki/Configuration/]] | [[Commands|https://github.com/deathstar/QServ/wiki/Commands/]] 
 
-###Server Commands
+###QServ Server Commands
 
 **me** 
 
@@ -50,11 +50,11 @@
 
 - Frag everyone  
 
-**callops **
+**callops**
 
 - Call server owners/operators through Console and in IRC if enabled
 
-**forceintermission **
+**forceintermission**
 
 - Force the next game intermission 
 
