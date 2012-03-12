@@ -1,12 +1,15 @@
 [[Installation|https://github.com/deathstar/QServ/wiki/Home/]] | [[Configuration|https://github.com/deathstar/QServ/wiki/Configuration/]] | [[Commands|https://github.com/deathstar/QServ/wiki/Commands/]] 
 
-**server-init.cfg configuration**
+**server-init.cfg Configuration**
 
-minimal Configuring of QServ can be done in the included server-init.cfg file. Below is a definition of the commands 
+You can configure your QServ Server using just the server-init.cfg file provided. 
 
 `serverdesc "QServ Unnamed"` - the description of the server for the server list
 
 `adminpass "qserv"` - the admin password used with #invadmin (adminpass) and /setmaster (adminpass)
+
+Note: If the welcome message (MOTD) is not showing up, reduce the amount of lines or text in the "welcomemsg".
+`welcomemsg "Welcome to this server"` - The welcome message for incoming clients 
 
 `operators "Admin"` - set the admin/operator(s) of the server
 
@@ -61,7 +64,6 @@ minimal Configuring of QServ can be done in the included server-init.cfg file. B
 **advanced configuration**
 
 Since QServ is written partially in C++ and Lua, it is easily moddable. Lua is a fairly simple language and changing things should be pretty easy to do. Most lua scripts for QServ are in the qserv/scripts directory, open the file with a text editor and change what you want.  
-
 
 
 
