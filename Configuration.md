@@ -8,7 +8,7 @@ You can configure your QServ Server using just the server-init.cfg file provided
 
 `adminpass "qserv"` - the admin password used with #invadmin (adminpass) and /setmaster (adminpass)
 
-### # Note: If the welcome message (MOTD) is not showing up, reduce the amount of lines or text in the "welcomemsg".
+****Note: If the welcome message (MOTD) is not showing up, reduce the amount of lines or text in the "welcomemsg".
 `welcomemsg "Welcome to this server"` - The welcome message for incoming clients 
 
 `operators "Admin"` - set the admin/operator(s) of the server
