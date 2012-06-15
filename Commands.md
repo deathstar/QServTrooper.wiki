@@ -92,7 +92,7 @@
 
 **persist**
 
-- Enables persistent teams
+- Enable persistent teams
 
 **jump**
 
