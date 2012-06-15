@@ -89,3 +89,11 @@
 **pausegame**
 
 - Pause the current game
+
+**persist**
+
+- Enables persistent teams
+
+**jump**
+
+- Command is self-explanatory 
