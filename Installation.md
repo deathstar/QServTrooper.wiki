@@ -33,7 +33,7 @@ once your done, refer to the [[Configuration page|https://github.com/deathstar/Q
 
 `./qserv: No such file or directory` - you forgot to use 'make'
 
-`make: command not found` - you don't have make, mac users install [[xCode|http://developer.apple.com/technologies/tools/xcode.html]], linux users: [[click here|http://www.linuxforums.org/forum/mandriva-linux/87569-how-install-make.html]], windows users this problem is obsolete. 
+`make: command not found` - you don't have make, mac users install [[xCode|http://developer.apple.com/technologies/tools/xcode.html]], linux users: [[click here|http://www.linuxforums.org/forum/mandriva-linux/87569-how-install-make.html]], windows users can use [[Cygwin|http://www.cygwin.com]], though functionality may be affected, otherwise this problem is obsolete.
 
 
 
