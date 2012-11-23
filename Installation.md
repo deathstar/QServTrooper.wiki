@@ -1,10 +1,10 @@
 ## Macintosh 
-
 ### What you need
 - Make (comes with [xCode](https://developer.apple.com/xcode/))
 - [CMake](http://www.cmake.org/cmake/resources/software.html)
 **When installing CMake, be sure to select "Install Command Line Links"**
 - [GeoIP](http://www.maxmind.com/en/installation) for Mac (optional)
+
 If you do not wish to download GeoIP for Mac, it can be turned off from server-init.cfg: look for Miscellaneous and change the variable to: enablegeoip 0
 
 ### Installing & Compiling
@@ -18,21 +18,18 @@ If you do not wish to download GeoIP for Mac, it can be turned off from server-i
 - If you want to run QServ in the background use: `nohup ./qserv &`
 
 ## Windows
-
 ### What you need
 - [GeoIP](http://www.maxmind.com/en/installation) for Windows (optional)
 
 ### Installing 
 - Visit the [Downloads](https://github.com/deathstar/QServ/downloads) page and choose a version of QServ.
 
-please note: QServ will not be updated for Windows, I am making a modification of Cube 2 that will use QServ for Mac and Windows
+please note: QServ will not be updated for Windows, I am making a modification of Cube 2 that will use QServ for Mac and Windows/
 
 - **You're all set!** Configure your server in "server-init.cfg" 
 - To start QServ, open the executable "QServ"
 
-
 ## Linux 
-
 ### What you need
 - [CMake](http://www.cmake.org/cmake/resources/software.html)
 - [GeoIP](http://www.maxmind.com/en/installation) for Linux (optional)
