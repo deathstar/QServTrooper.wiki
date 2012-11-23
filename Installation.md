@@ -8,13 +8,13 @@ If you do not wish to download GeoIP for Mac, it can be turned off from server-i
 
 ### Installing & Compiling
 - Open "Terminal" (Applications/Utilities)
-- Type: git clone git://github.com/deathstar/QServ.git
-- Change directories to the QServ folder (type: cd QServ)
-- Type: cmake .; make
+- Type: `git clone git://github.com/deathstar/QServ.git`
+- Change directories to the QServ folder (type: `cd QServ`)
+- Type: `cmake .; make`
 
 - You're all set! Configure your server in "server-init.cfg"  
-- To start QServ, use ./qserv
-- If you want to run QServ in the background use: nohup ./qserv &
+- To start QServ, use `./qserv`
+- If you want to run QServ in the background use: `nohup ./qserv &`
 
 ## Windows
 
@@ -38,10 +38,10 @@ please note: QServ will not be updated for Windows, I am making a modification o
 
 ### Installing 
 - Open "Terminal" (Search->Terminal)
-- Type: git clone git://github.com/deathstar/QServ.git
-- Change directories to the QServ folder (type: cd QServ)
-- Type: cmake .; make
+- Type: `git clone git://github.com/deathstar/QServ.git`
+- Change directories to the QServ folder (type: `cd QServ`)
+- Type: `cmake .; make`
 
 - You're all set! Configure your server in "server-init.cfg"  
-- To start QServ, use ./qserv
-- If you want to run QServ in the background use: nohup ./qserv &
+- To start QServ, use `./qserv`
+- If you want to run QServ in the background use: `nohup ./qserv &`
