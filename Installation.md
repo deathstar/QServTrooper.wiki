@@ -12,7 +12,8 @@ If you do not wish to download GeoIP for Mac, it can be turned off from server-i
 - Change directories to the QServ folder (type: cd QServ)
 - Type: cmake .; make
 
-- You're all set! To start QServ, use ./qserv
+- You're all set! Configure your server in "server-init.cfg"  
+- To start QServ, use ./qserv
 - If you want to run QServ in the background use: nohup ./qserv &
 
 ## Windows
@@ -25,8 +26,9 @@ If you do not wish to download GeoIP for Mac, it can be turned off from server-i
 
 please note: QServ will not be updated for Windows, I am making a modification of Cube 2 that will use QServ for Mac and Windows
 
-- You're all set! To start QServ, use ./qserv
-- If you want to run QServ in the background use: nohup ./qserv &
+- You're all set! Configure your server in "server-init.cfg" 
+- To start QServ, open the executable "QServ"
+
 
 ## Linux 
 
@@ -40,5 +42,6 @@ please note: QServ will not be updated for Windows, I am making a modification o
 - Change directories to the QServ folder (type: cd QServ)
 - Type: cmake .; make
 
-- You're all set! To start QServ, use ./qserv
+- You're all set! Configure your server in "server-init.cfg"  
+- To start QServ, use ./qserv
 - If you want to run QServ in the background use: nohup ./qserv &
