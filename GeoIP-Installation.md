@@ -1,4 +1,4 @@
-# Mac
+## Mac
 
 - Download the [GeoIp Library](http://webscripts.softpedia.com/dyn-postdownload.php?p=64878&t=0&i=1)
 - Change directories to the GeoIP Library `cd GeoIP-1.4.8`
@@ -7,7 +7,7 @@
 
 **You're all set!** Now you can see where people are from. 
 
-# Windows
+## Windows
 
 - Download the GeoIP C Library 
 - Install it 
