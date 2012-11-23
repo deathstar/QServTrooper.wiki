@@ -1,14 +1,15 @@
 ## Macintosh 
 
 ### What you need
-- make (comes with xCode)
-- CMake
-- GeoIP for mac (optional)
+- make (comes with [xCode](https://developer.apple.com/xcode/))
+- [CMake](http://www.cmake.org/cmake/resources/software.html)
+- [GeoIP](http://www.maxmind.com/en/installation) for mac (optional)
+If you do not wish to download GeoIP for Mac, it can be turned off from server-init.cfg: enablegeoip 0
 
 ### Installing & Compiling
 - Open "Terminal" (Applications/Utilities)
 - Type: git clone git://github.com/deathstar/QServ.git
-- Change directories to the QServ file (type: cd NAMEOFQSERVFOLDER)
+- Change directories to the QServ folder (type: cd QServ)
 - Type: cmake .; make
 
 - You're all set! To start QServ, use ./qserv
