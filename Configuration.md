@@ -1,4 +1,6 @@
-[[Installation|https://github.com/deathstar/QServ/wiki/Home/]] | [[Configuration|https://github.com/deathstar/QServ/wiki/Configuration/]] | [[Commands|https://github.com/deathstar/QServ/wiki/Commands/]] 
+**[[Configuration|https://github.com/deathstar/QServ/wiki/Configuration/]]** | [[Commands|https://github.com/deathstar/QServ/wiki/Commands/]] |
+[[GeoIP Installation|https://github.com/deathstar/QServ/wiki/GeoIP-Installation/]] |
+[[QServ Installation|https://github.com/deathstar/QServ/wiki/QServ-Installation/]] 
 
 **server-init.cfg Configuration**
 
@@ -64,6 +66,5 @@ Note: If the welcome message (MOTD) is not showing up, reduce the amount of line
 **advanced configuration**
 
 Since QServ is written partially in C++ and Lua, it is easily moddable. Lua is a fairly simple language and changing things should be pretty easy to do. Most lua scripts for QServ are in the qserv/scripts directory, open the file with a text editor and change what you want.  
-
 
 
