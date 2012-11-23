@@ -1,7 +1,7 @@
 ## Macintosh 
 
 ### What you need
-- make (comes with [xCode](https://developer.apple.com/xcode/))
+- Make (comes with [xCode](https://developer.apple.com/xcode/))
 - [CMake](http://www.cmake.org/cmake/resources/software.html)
 - [GeoIP](http://www.maxmind.com/en/installation) for Mac (optional)
 If you do not wish to download GeoIP for Mac, it can be turned off from server-init.cfg: enablegeoip 0
@@ -12,7 +12,7 @@ If you do not wish to download GeoIP for Mac, it can be turned off from server-i
 - Change directories to the QServ folder (type: `cd QServ`)
 - Type: `cmake .; make`
 
-- You're all set! Configure your server in "server-init.cfg"  
+- **You're all set!** Configure your server in "server-init.cfg"  
 - To start QServ, use `./qserv`
 - If you want to run QServ in the background use: `nohup ./qserv &`
 
@@ -26,7 +26,7 @@ If you do not wish to download GeoIP for Mac, it can be turned off from server-i
 
 please note: QServ will not be updated for Windows, I am making a modification of Cube 2 that will use QServ for Mac and Windows
 
-- You're all set! Configure your server in "server-init.cfg" 
+- **You're all set!** Configure your server in "server-init.cfg" 
 - To start QServ, open the executable "QServ"
 
 
@@ -42,6 +42,6 @@ please note: QServ will not be updated for Windows, I am making a modification o
 - Change directories to the QServ folder (type: `cd QServ`)
 - Type: `cmake .; make`
 
-- You're all set! Configure your server in "server-init.cfg"  
+- **You're all set!** Configure your server in "server-init.cfg"  
 - To start QServ, use `./qserv`
 - If you want to run QServ in the background use: `nohup ./qserv &`
