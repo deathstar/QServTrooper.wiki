@@ -1,3 +1,8 @@
+[[Commands|https://github.com/deathstar/QServ/wiki/Commands/]] |
+[[Configuration|https://github.com/deathstar/QServ/wiki/Configuration/]] | 
+[[GeoIP Installation|https://github.com/deathstar/QServ/wiki/GeoIP-Installation/]] |
+**[[QServ Installation|https://github.com/deathstar/QServ/wiki/QServ-Installation/]]**
+
 ## Macintosh 
 ### What you need
 - Make (comes with [xCode](https://developer.apple.com/xcode/))
