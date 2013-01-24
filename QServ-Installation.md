@@ -29,7 +29,7 @@ If you do not wish to download GeoIP for Mac, it can be turned off from server-i
 ### Installing 
 - Visit the [Downloads](https://github.com/deathstar/QServ/downloads) page and choose a version of QServ.
 
-please note: QServ will not be updated for Windows, I am making a modification of Cube 2 that will use QServ for Mac and Windows/
+please note: QServ will be updated for the Collect Edition as a Beta Release. 
 
 - **You're all set!** Configure your server in "server-init.cfg" 
 - To start QServ, open the executable "QServ"
