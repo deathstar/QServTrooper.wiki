@@ -3,6 +3,8 @@
 [[GeoIP Installation|https://github.com/deathstar/QServ/wiki/GeoIP-Installation/]] |
 **[[QServ Installation|https://github.com/deathstar/QServ/wiki/QServ-Installation/]]**
 
+**Current builds and source files for QServ are outdated. QServ is currently being ported to Collect Edition and should be along shortly.**
+
 ## Macintosh 
 ### What you need
 - Make (comes with [xCode](https://developer.apple.com/xcode/))
