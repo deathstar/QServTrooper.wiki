@@ -7,11 +7,12 @@
 
 ## Macintosh 
 ### What you need
-- Make (comes with [xCode](https://developer.apple.com/xcode/))
 - [CMake](http://www.cmake.org/cmake/resources/software.html)
 **When installing CMake, be sure to select "Install Command Line Links"**
-- [GeoIP](http://www.maxmind.com/en/installation) for Mac (optional)
 - Command Line Tools from xCode
+- xCode itself 
+- Make (comes with [xCode](https://developer.apple.com/xcode/))
+- [GeoIP](http://www.maxmind.com/en/installation) for Mac (optional)
 
 If you do not wish to download GeoIP for Mac, it can be turned off from server-init.cfg: look for Miscellaneous and change the variable to: enablegeoip 0
 
