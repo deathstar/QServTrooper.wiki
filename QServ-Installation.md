@@ -23,7 +23,7 @@ If you do not wish to download GeoIP for Mac, it can be turned off from server-i
 
 - **You're all set!** Configure your server in "server-init.cfg"  
 - To start QServ, use `./qserv`
-- If you want to run QServ in the background use: `nohup ./qserv &`
+- If you want to run QServ in the background use: `nohup ./qserv &`, to stop it, run type `top`, find the QServ Process ID number and then type `killall IDNUMBER`
 
 ## Windows
 ### What you need
