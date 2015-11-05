@@ -11,7 +11,6 @@
 **When installing CMake, be sure to select "Install Command Line Links"**
 - Command Line Tools from xCode
 - xCode itself 
-- Make (comes with [xCode](https://developer.apple.com/xcode/))
 - [GeoIP](http://www.maxmind.com/en/installation) for Mac (optional)
 
 If you do not wish to download GeoIP for Mac, it can be turned off from server-init.cfg: look for Miscellaneous and change the variable to: enablegeoip 0
