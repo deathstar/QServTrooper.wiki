@@ -3,7 +3,8 @@
 [[GeoIP Installation|https://github.com/deathstar/QServ/wiki/GeoIP-Installation/]] |
 **[[QServ Installation|https://github.com/deathstar/QServ/wiki/QServ-Installation/]]**
 
-**Current builds and source files for QServ are outdated. QServ is currently being ported to Collect Edition and should be along shortly.**
+**This is the wiki for the old QServ, however most things still apply to QServCollect.**
+**The most up to date readme is readme.txt from QServCollect**
 
 ## Macintosh 
 ### What you need
